@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <circle cx="128" cy="128" r="124" fill="#FDF2EF" stroke="#8E1F3C" stroke-width="4"/>
+  <!-- sprout -->
+  <path d="M78 108 q-2 -22 14 -26 q4 14 -14 26" fill="#7D8C6F"/>
+  <path d="M92 104 q6 -18 20 -16 q0 14 -20 16" fill="#7D8C6F"/>
+  <path d="M84 108 L84 128" stroke="#8E1F3C" stroke-width="4" stroke-linecap="round"/>
+  <path d="M70 128 q14 -8 28 0 l-4 12 q-10 -6 -20 0 z" fill="#8E1F3C"/>
+  <!-- house -->
+  <g fill="none" stroke="#8E1F3C" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M96 112 L128 80 L160 112"/>
+    <path d="M102 106 L102 152 L154 152 L154 106"/>
+    <rect x="110" y="118" width="12" height="10"/>
+    <rect x="134" y="118" width="12" height="10"/>
+    <rect x="121" y="132" width="14" height="20"/>
+  </g>
+  <text x="128" y="184" text-anchor="middle" font-family="Georgia,serif" font-size="28" letter-spacing="4" fill="#8E1F3C">H &amp; H</text>
+  <text x="128" y="200" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" letter-spacing="3" fill="#8E1F3C">HAVEN &amp; HOME</text>
+</svg>
