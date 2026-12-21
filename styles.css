@@ -124,3 +124,8 @@ html,body{overflow-x:hidden}
 /* Aurelle logo in avatar + about card */
 .p-avatar-img{object-fit:contain;padding:3px;background:#F5F1E6}
 .about-card>img{object-fit:contain;background:#F5F1E6;border-radius:22px}
+
+/* Aurelle hero outfit card */
+.pin-card.pin-outfit img{object-fit:contain;background:#F5F1E6;padding:18px}
+.explore-btn{display:inline-block;background:var(--terra);color:#fff;border-radius:999px;padding:6px 12px;font-size:12px;font-weight:700;text-decoration:none}
+.explore-btn:hover{background:var(--terra-dark)}
